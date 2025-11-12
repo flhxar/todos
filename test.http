@@ -1,0 +1,33 @@
+### GET all todos
+GET http://localhost:3000/api/todos
+X-API-KEY: RAHASIA
+Accept: application/json
+
+### Create new todo
+POST http://localhost:3000/api/todos
+Content-Type: application/json
+Accept: application/json
+X-API-KEY: RAHASIA
+
+{
+  "title": "Task 3"
+}
+
+### Get todo by id
+GET http://localhost:3000/api/todos/4
+Accept: application/json
+X-API-Key: RAHASIA
+
+### Update todo by Id
+PUT http://localhost:3000/api/todos/4
+Accept: application/json
+Content-Type: application/json
+X-API-Key: RAHASIA
+
+{
+  "is_completed": true
+}
+
+### Delete todo by Id
+DELETE http://localhost:3000/api/todos/4X-API-Key: RAHASIA
+Accept: application/json
